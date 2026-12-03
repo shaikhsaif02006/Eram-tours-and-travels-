@@ -1,0 +1,6 @@
+{
+  "name": "Eram Tours and Travels",
+  "description": "Reliable Mumbai cab rentals, airport transfers, outstation tours, and group Tempo Traveller bookings by Eram Tours and Travels. Your Journey, Our Responsibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
